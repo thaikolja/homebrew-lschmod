@@ -11,7 +11,7 @@ This is a Homebrew tap containing formulas for the CLI tool `lschmod`, available
 To use this tap, run:
 
 ```bash
-brew tap thaikolja/homebrew
+brew tap thaikolja/lschmod
 ```
 
 Then you can install any formula from this tap:
@@ -20,14 +20,8 @@ Then you can install any formula from this tap:
 brew install lschmod
 ```
 
-Or in one command:
-
-```bash
-brew install thaikolja/homebrew/lschmod
-```
-
 ## About lschmod
 
-lschmod is a bash script that displays files and directories in a tree structure with their numeric chmod permissions (e.g., 755, 644). It respects .gitignore patterns by default and offers options for showing hidden files and limiting search depth.
+lschmod is a bash script that displays files and directories in a tree structure with their numeric chmod permissions (e.g., 755, 644). It respects .gitignore patterns by default and offers options to show hidden files and limit search depth.
 
-For more information about lschmod, visit: https://gitlab.com/thaikolja/lschmod
+For more information about **lschmod**, visit: https://github.com/thaikolja/lschmod
